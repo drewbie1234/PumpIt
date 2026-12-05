@@ -8,6 +8,21 @@ No account. No ads. Cars and fills stay on the phone.
 
 Pump It was built with [Grok](https://grok.com).
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/map.png" width="250" alt="Map with live prices"><br><sub>Map with live prices</sub></td>
+    <td align="center"><img src="docs/screenshots/station.png" width="250" alt="Station details"><br><sub>Station details</sub></td>
+    <td align="center"><img src="docs/screenshots/log.png" width="250" alt="Log a fill"><br><sub>Log a fill</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/history.png" width="250" alt="Fill history"><br><sub>Fill history</sub></td>
+    <td align="center"><img src="docs/screenshots/stats.png" width="250" alt="Stats"><br><sub>Stats</sub></td>
+    <td align="center"><img src="docs/screenshots/settings.png" width="250" alt="Settings"><br><sub>Settings</sub></td>
+  </tr>
+</table>
+
 **Package:** `uk.pumpit.app`  
 **Version:** 1.0.1  
 **Licence:** [MIT](./LICENSE)  
